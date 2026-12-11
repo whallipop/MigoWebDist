@@ -2071,6 +2071,17 @@
           "x": 24519.728416428676,
           "y": 552.6420152516301
         }
+      },
+      {
+        "id": "theme-54",
+        "type": "theme",
+        "insights": [
+          "箱子"
+        ],
+        "position": {
+          "x": -1039.3466539057722,
+          "y": 27.097305321940297
+        }
       }
     ],
     "groups": [
@@ -2081,7 +2092,8 @@
         "memberNodeIds": [
           "theme-2",
           "node-1",
-          "theme-7"
+          "theme-7",
+          "theme-54"
         ],
         "collapsed": false,
         "position": {
@@ -2420,14 +2432,6 @@
         "sourcePort": "right",
         "targetNodeId": "node-1",
         "targetPort": "left",
-        "dependencyType": "direct"
-      },
-      {
-        "id": "edge-10",
-        "sourceNodeId": "rule-1",
-        "sourcePort": "bottom",
-        "targetNodeId": "theme-2",
-        "targetPort": "top",
         "dependencyType": "direct"
       },
       {
@@ -4341,12 +4345,28 @@
         "targetNodeId": "theme-102",
         "targetPort": "left",
         "dependencyType": "direct"
+      },
+      {
+        "id": "edge-246",
+        "sourceNodeId": "theme-54",
+        "sourcePort": "right",
+        "targetNodeId": "theme-2",
+        "targetPort": "left",
+        "dependencyType": "direct"
+      },
+      {
+        "id": "edge-10",
+        "sourceNodeId": "rule-1",
+        "sourcePort": "bottom",
+        "targetNodeId": "theme-54",
+        "targetPort": "top",
+        "dependencyType": "direct"
       }
     ],
     "bake": {
       "version": 1,
-      "sourceFingerprint": "c9372125",
-      "generatedAt": "2026-09-20T05:53:55.901Z",
+      "sourceFingerprint": "cbb4e51a",
+      "generatedAt": "2026-12-11T16:14:35.541Z",
       "nodes": {
         "node-1": {
           "dependencyLayers": [
@@ -4359,15 +4379,16 @@
             [
               "tech-1",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
             ]
           ],
           "indirectDependencyNodeIds": [],
-          "sequenceId": "sequence:theme-2|node-1|theme-7",
-          "color": "#4e6f57"
+          "sequenceId": "sequence:theme-54|theme-2|node-1|theme-7",
+          "color": "#7b5961"
         },
         "node-2": {
           "dependencyLayers": [
@@ -4385,7 +4406,8 @@
               "tech-2",
               "tech-6",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4459,7 +4481,8 @@
               "tech-5",
               "tech-6",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4508,12 +4531,13 @@
               "rule-27"
             ],
             [
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ]
           ],
           "indirectDependencyNodeIds": [],
-          "sequenceId": "sequence:theme-2|node-1|theme-7",
-          "color": "#4e6f57"
+          "sequenceId": "sequence:theme-54|theme-2|node-1|theme-7",
+          "color": "#7b5961"
         },
         "theme-3": {
           "dependencyLayers": [
@@ -4532,7 +4556,8 @@
               "tech-5",
               "tech-6",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4589,7 +4614,8 @@
               "tech-1",
               "tech-6",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4639,7 +4665,8 @@
               "tech-5",
               "tech-6",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4693,7 +4720,8 @@
               "tech-5",
               "tech-6",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4742,7 +4770,8 @@
             [
               "tech-1",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4752,8 +4781,8 @@
             ]
           ],
           "indirectDependencyNodeIds": [],
-          "sequenceId": "sequence:theme-2|node-1|theme-7",
-          "color": "#4e6f57"
+          "sequenceId": "sequence:theme-54|theme-2|node-1|theme-7",
+          "color": "#7b5961"
         },
         "theme-8": {
           "dependencyLayers": [
@@ -4775,7 +4804,8 @@
               "tech-5",
               "tech-6",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4829,7 +4859,8 @@
               "tech-5",
               "tech-6",
               "tech-7",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4919,7 +4950,8 @@
               "tech-6",
               "tech-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -4993,7 +5025,8 @@
               "tech-6",
               "tech-7",
               "tech-11",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -5060,7 +5093,8 @@
               "tech-6",
               "tech-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -5132,7 +5166,8 @@
               "tech-6",
               "tech-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2"
@@ -5202,7 +5237,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -5294,7 +5330,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -5396,7 +5433,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -5492,7 +5530,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -5595,7 +5634,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -5687,7 +5727,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -5769,7 +5810,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -5854,7 +5896,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -5928,7 +5971,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6018,7 +6062,8 @@
               "tech-7",
               "rule-7",
               "tech-10",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6139,7 +6184,8 @@
               "tech-10",
               "tech-16",
               "tech-17",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6253,7 +6299,8 @@
               "tech-10",
               "tech-16",
               "tech-17",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6373,7 +6420,8 @@
               "rule-7",
               "tech-10",
               "tech-16",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6497,7 +6545,8 @@
               "rule-7",
               "tech-10",
               "tech-16",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6605,7 +6654,8 @@
               "rule-7",
               "tech-10",
               "tech-16",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6718,7 +6768,8 @@
               "rule-7",
               "tech-10",
               "tech-16",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6832,7 +6883,8 @@
               "rule-7",
               "tech-10",
               "tech-16",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -6944,7 +6996,8 @@
               "tech-10",
               "tech-16",
               "tech-17",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -7066,7 +7119,8 @@
               "tech-10",
               "tech-16",
               "tech-17",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -7191,7 +7245,8 @@
               "tech-10",
               "tech-16",
               "tech-17",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -7327,7 +7382,8 @@
               "tech-16",
               "tech-17",
               "rule-14",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -7648,7 +7704,8 @@
               "tech-16",
               "tech-17",
               "rule-14",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -7807,7 +7864,8 @@
               "rule-14",
               "tech-24",
               "tech-26",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -7990,7 +8048,8 @@
               "rule-14",
               "tech-24",
               "tech-26",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -8182,7 +8241,8 @@
               "tech-16",
               "tech-17",
               "rule-14",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -8334,7 +8394,8 @@
               "tech-16",
               "tech-17",
               "rule-14",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -8480,7 +8541,8 @@
               "tech-16",
               "tech-17",
               "rule-14",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -8629,7 +8691,8 @@
               "tech-16",
               "tech-17",
               "rule-14",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -8782,7 +8845,8 @@
               "tech-16",
               "tech-17",
               "rule-14",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -8939,7 +9003,8 @@
               "tech-17",
               "rule-14",
               "tech-24",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -9101,7 +9166,8 @@
               "rule-14",
               "tech-24",
               "tech-26",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -9274,7 +9340,8 @@
               "tech-24",
               "tech-25",
               "tech-26",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -9451,7 +9518,8 @@
               "rule-14",
               "tech-24",
               "tech-26",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -9626,7 +9694,8 @@
               "rule-14",
               "tech-24",
               "tech-26",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -9802,7 +9871,8 @@
               "tech-24",
               "tech-25",
               "tech-26",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -9984,7 +10054,8 @@
               "tech-24",
               "tech-25",
               "tech-26",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -10167,7 +10238,8 @@
               "tech-25",
               "tech-26",
               "tech-29",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -10354,7 +10426,8 @@
               "tech-25",
               "tech-26",
               "tech-29",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -10544,7 +10617,8 @@
               "tech-25",
               "tech-26",
               "tech-29",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -10750,7 +10824,8 @@
               "tech-25",
               "tech-26",
               "tech-29",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -10944,7 +11019,8 @@
               "tech-25",
               "tech-26",
               "tech-29",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -11169,7 +11245,8 @@
               "tech-29",
               "tech-30",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -11382,7 +11459,8 @@
               "tech-25",
               "tech-26",
               "tech-29",
-              "tech-41"
+              "tech-41",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -11590,7 +11668,8 @@
               "rule-21",
               "rule-22",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -11803,7 +11882,8 @@
               "tech-30",
               "rule-21",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -12035,7 +12115,8 @@
               "rule-21",
               "rule-22",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -12251,7 +12332,8 @@
               "tech-30",
               "rule-21",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -12467,7 +12549,8 @@
               "rule-22",
               "tech-31",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -12694,7 +12777,8 @@
               "rule-21",
               "rule-22",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -12916,7 +13000,8 @@
               "rule-22",
               "tech-31",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -13147,7 +13232,8 @@
               "rule-22",
               "tech-31",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -13371,7 +13457,8 @@
               "rule-21",
               "rule-22",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -13604,7 +13691,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -13863,7 +13951,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -14114,7 +14203,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -14376,7 +14466,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -14641,7 +14732,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -14896,7 +14988,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -15161,7 +15254,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -15418,7 +15512,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -15681,7 +15776,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -15954,7 +16050,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -16225,7 +16322,8 @@
               "tech-31",
               "rule-23",
               "tech-41",
-              "tech-28"
+              "tech-28",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -16513,7 +16611,8 @@
               "rule-23",
               "tech-41",
               "tech-28",
-              "tech-42"
+              "tech-42",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -16799,7 +16898,8 @@
               "tech-40",
               "tech-41",
               "tech-28",
-              "tech-42"
+              "tech-42",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -17083,7 +17183,8 @@
               "rule-26",
               "tech-41",
               "tech-28",
-              "tech-42"
+              "tech-42",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -17439,7 +17540,8 @@
               "tech-41",
               "tech-28",
               "tech-42",
-              "tech-43"
+              "tech-43",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -17761,7 +17863,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-46"
+              "tech-46",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -18061,7 +18164,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-46"
+              "tech-46",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -18357,7 +18461,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-46"
+              "tech-46",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -18683,7 +18788,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-46"
+              "tech-46",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -18987,7 +19093,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-46"
+              "tech-46",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -19308,7 +19415,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-46"
+              "tech-46",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -19620,7 +19728,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-46"
+              "tech-46",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -19944,7 +20053,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-46"
+              "tech-46",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -20250,7 +20360,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-49"
+              "tech-49",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -20601,7 +20712,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-49"
+              "tech-49",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -20910,7 +21022,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-49"
+              "tech-49",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -21213,7 +21326,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-49"
+              "tech-49",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -21517,7 +21631,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-49"
+              "tech-49",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -21817,7 +21932,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-49"
+              "tech-49",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -22129,7 +22245,8 @@
               "tech-28",
               "tech-42",
               "tech-43",
-              "tech-49"
+              "tech-49",
+              "theme-54"
             ],
             [
               "theme-2",
@@ -22373,6 +22490,16 @@
           "indirectDependencyNodeIds": [],
           "sequenceId": "fixed:tech",
           "color": "#64d9dc"
+        },
+        "theme-54": {
+          "dependencyLayers": [
+            [
+              "rule-1"
+            ]
+          ],
+          "indirectDependencyNodeIds": [],
+          "sequenceId": "sequence:theme-54|theme-2|node-1|theme-7",
+          "color": "#7b5961"
         }
       }
     }
