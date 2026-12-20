@@ -292,7 +292,7 @@
           "雨外：教学"
         ],
         "position": {
-          "x": 2972.739389046479,
+          "x": 2973.0226287883097,
           "y": 23.981913645311693
         }
       },
@@ -2210,9 +2210,9 @@
         "type": "group",
         "name": "雨机制引入",
         "memberNodeIds": [
-          "theme-11",
           "theme-13",
-          "theme-14"
+          "theme-14",
+          "theme-11"
         ],
         "collapsed": false,
         "position": {
@@ -4476,7 +4476,7 @@
     "bake": {
       "version": 1,
       "sourceFingerprint": "5ed98cd3",
-      "generatedAt": "2026-12-15T05:11:31.441Z",
+      "generatedAt": "2026-12-20T01:47:33.886Z",
       "nodes": {
         "node-1": {
           "dependencyLayers": [
