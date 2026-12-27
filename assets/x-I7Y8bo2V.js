@@ -1,4 +1,4 @@
-import{c as o}from"./styles-CZnKM76u.js";/**
+import{a as o}from"./styles-C0UNl7sC.js";/**
  * @license lucide-react v1.7.0 - ISC
  *
  * This source code is licensed under the ISC license.
@@ -8,4 +8,4 @@ import{c as o}from"./styles-CZnKM76u.js";/**
  *
  * This source code is licensed under the ISC license.
  * See the LICENSE file in the root directory of this source tree.
- */const c=[["path",{d:"M18 6 6 18",key:"1bl5f8"}],["path",{d:"m6 6 12 12",key:"d8bk6v"}]],n=o("x",c);export{h as C,n as X};
+ */const e=[["path",{d:"M18 6 6 18",key:"1bl5f8"}],["path",{d:"m6 6 12 12",key:"d8bk6v"}]],n=o("x",e);export{h as C,n as X};
